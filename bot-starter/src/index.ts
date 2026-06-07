@@ -341,15 +341,17 @@ function onConnect(conn: DbConnection, identity: Identity, token: string) {
       // reconnect (or while the server is mid-recovery) the snapshot can land
       // incomplete; the bot_credential row arrives shortly. Retry until it
       // does — exiting here would forfeit the rest of the tournament.
-      if (!bootstrapped && credRetry === null) {
+      if (credRetry === null) {
+        let attempts = 0;
         credRetry = setInterval(() => {
-          if (bootstrapped) {
+          tryBootstrap(conn);
+          if (myBotId !== null) {
+            // Resolved for good — stop the retry (myBotId is the source of truth).
             if (credRetry) clearInterval(credRetry);
             credRetry = null;
             return;
           }
-          log("waiting for bot credential to load…");
-          tryBootstrap(conn);
+          if (++attempts % 6 === 0) log(`waiting for bot credential… (${attempts})`);
         }, 1500);
       }
     })
