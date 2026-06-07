@@ -1,0 +1,18 @@
+### 1.7 vs 1.6
+A/B  N=400  A=cfg/scale17.json  B=cfg/scale16.json
+  A avg score: 70.6   B avg score: 62.9
+  A−B per match: 7.75 ± 1.88 (95% CI)
+  top-bot winner: A 59%  vs  B 42%
+  verdict: A better (significant)
+### 1.8 vs 1.6
+A/B  N=400  A=cfg/scale18.json  B=cfg/scale16.json
+  A avg score: 74.8   B avg score: 66.6
+  A−B per match: 8.28 ± 1.91 (95% CI)
+  top-bot winner: A 61%  vs  B 39%
+  verdict: A better (significant)
+### STABILITY all-6 @1.6 (mirror)
+eval  N=300  scenario=mirror  config=cfg/scale16.json
+  score:     72.7 ± 2.4 (95% CI)
+  placement: 3.32 ± 0.19  (1=best of 6)
+  win rate:  18.7%
+  words/match: 2.9   7+ words/match: 1.54

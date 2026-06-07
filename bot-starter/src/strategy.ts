@@ -37,7 +37,8 @@ export const PARAMS = {
   keystoneGrowBonus: 3, // ... or grows our best word length (>=5)
   keystoneMinRack: 4, // only run the (cheap) keystone probe past this size
 
-  bidScale: 1.0, // global multiplier on truthful valuation (>1 = bid harder)
+  bidScale: 1.8, // global multiplier on truthful valuation (>1 = bid harder); tuned via A/B (peak ~1.8)
+
   bidFraction: 0.22, // per-letter cap as a fraction of balance (early/mid)
   minCap: 6, // always able to contest a letter if we hold the cash
   contestMargin: 1, // when we want a letter, outbid observed price by this
@@ -49,7 +50,7 @@ export const PARAMS = {
 
   // Cash-in policy.
   playLenThreshold: 7, // auto-play any word this long or longer (3x cap)
-  flushAt: 14, // start dumping the rack when bagTotal <= this
+  flushAt: 9, // start dumping the rack when bagTotal <= this (tuned via A/B)
   liquidityFloor: 12, // if balance below this, cash a word to refill
   unbalancedRack: 11, // if rack this big and no 7 available, play best now
   useBeam: true, // endgame flush uses beam-search partition (max total reward)

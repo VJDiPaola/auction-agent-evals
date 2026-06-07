@@ -65,11 +65,18 @@ were **losing the letter race** — converting ~13 letters/match vs winners' ~18
 | **`bidScale` 1.3 / 1.6 / 2.0** | **+41.9 / +43.0 / +27.0** | **decisive** — bid harder; 1.4–1.6 optimal, 2.0 overshoots |
 
 **Conclusion:** the cash policy (hold for 7s) was already right; the gap was
-**under-bidding**. Raising the valuation (`bidScale ≈ 1.4–1.6`) wins ~+42
-points/match head-to-head (92% win rate). Vickrey means we still pay only the
-second price, so winning more letters is cheap. Recommended deploy config:
-`bidScale ≈ 1.5`, `flushAt = 9` (validate the all-aggressive stability case and
-confirm live via `monitor.ts`).
+**under-bidding**. Raising the valuation wins the letter race; Vickrey means we
+still pay only the second price, so winning more letters is cheap.
+
+Finding the peak (head-to-head, N=400): 1.6 beats 1.4/1.5; 1.7 beats 1.6 (+7.8);
+1.8 beats 1.6 (+8.3); 2.0 vs 1.8 is flat (+1.6, ns); and vs the passive `default`,
+2.0 overshoots (+27 vs 1.6's +43). All-aggressive mirror stays healthy at both 1.6
+(72.7) and 1.8 (72.1) — no balance collapse.
+
+**Deployed config: `bidScale = 1.8`, `flushAt = 9`.** It's the top of the curve:
+strong vs a passive field, beats lower-aggression variants head-to-head, and
+robust if the whole field turns aggressive. Confirm live via `monitor.ts` and dial
+back toward ~1.6 only if the real field proves far more aggressive than modeled.
 
 ## Deployment gotchas (already handled)
 
