@@ -1,0 +1,24 @@
+### scale13 vs default
+A/B  N=300  A=cfg/scale13.json  B=default
+  A avg score: 88.9   B avg score: 47.0
+  A−B per match: 41.93 ± 2.53 (95% CI)
+  top-bot winner: A 92%  vs  B 8%
+  verdict: A better (significant)
+### scale16 vs default
+A/B  N=300  A=cfg/scale16.json  B=default
+  A avg score: 88.4   B avg score: 45.5
+  A−B per match: 42.99 ± 2.60 (95% CI)
+  top-bot winner: A 92%  vs  B 8%
+  verdict: A better (significant)
+### scale20 vs default
+A/B  N=300  A=cfg/scale20.json  B=default
+  A avg score: 79.5   B avg score: 52.4
+  A−B per match: 27.02 ± 2.73 (95% CI)
+  top-bot winner: A 83%  vs  B 17%
+  verdict: A better (significant)
+### scale16key vs default
+A/B  N=300  A=cfg/scale16key.json  B=default
+  A avg score: 88.4   B avg score: 45.5
+  A−B per match: 42.99 ± 2.60 (95% CI)
+  top-bot winner: A 92%  vs  B 8%
+  verdict: A better (significant)

@@ -1,0 +1,7 @@
+node_modules/
+.token-*
+.token-owner-*
+*.log
+bot.log
+dist/
+.DS_Store

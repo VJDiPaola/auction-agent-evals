@@ -1,0 +1,24 @@
+### bid32 vs default
+A/B  N=300  A=cfg/bid32.json  B=default
+  A avg score: 68.7   B avg score: 67.3
+  A−B per match: 1.37 ± 2.81 (95% CI)
+  top-bot winner: A 52%  vs  B 48%
+  verdict: no significant difference
+### cap9 vs default
+A/B  N=300  A=cfg/cap9.json  B=default
+  A avg score: 68.0   B avg score: 68.5
+  A−B per match: -0.52 ± 2.77 (95% CI)
+  top-bot winner: A 53%  vs  B 47%
+  verdict: no significant difference
+### key13 vs default
+A/B  N=300  A=cfg/key13.json  B=default
+  A avg score: 69.5   B avg score: 67.1
+  A−B per match: 2.38 ± 2.75 (95% CI)
+  top-bot winner: A 54%  vs  B 46%
+  verdict: no significant difference
+### aggro vs default
+A/B  N=300  A=cfg/aggro.json  B=default
+  A avg score: 68.3   B avg score: 68.2
+  A−B per match: 0.12 ± 2.85 (95% CI)
+  top-bot winner: A 51%  vs  B 49%
+  verdict: no significant difference

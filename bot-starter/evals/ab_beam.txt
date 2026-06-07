@@ -1,0 +1,5 @@
+A/B  N=300  A=cfg/beam.json  B=cfg/nobeam.json
+  A avg score: 67.2   B avg score: 68.8
+  A−B per match: -1.65 ± 2.65 (95% CI)
+  top-bot winner: A 49%  vs  B 51%
+  verdict: no significant difference

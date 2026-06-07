@@ -1,0 +1,18 @@
+### cash5 (play 5+) vs default
+A/B  N=300  A=cfg/cash5.json  B=default
+  A avg score: 47.1   B avg score: 72.7
+  A−B per match: -25.60 ± 2.04 (95% CI)
+  top-bot winner: A 12%  vs  B 88%
+  verdict: B better (significant)
+### cash4 (play 4+) vs default
+A/B  N=300  A=cfg/cash4.json  B=default
+  A avg score: 38.2   B avg score: 75.7
+  A−B per match: -37.49 ± 1.97 (95% CI)
+  top-bot winner: A 2%  vs  B 98%
+  verdict: B better (significant)
+### cashaggro (play5+ & bid harder) vs default
+A/B  N=300  A=cfg/cashaggro.json  B=default
+  A avg score: 47.4   B avg score: 72.6
+  A−B per match: -25.16 ± 2.10 (95% CI)
+  top-bot winner: A 12%  vs  B 88%
+  verdict: B better (significant)

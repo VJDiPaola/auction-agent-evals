@@ -1,0 +1,24 @@
+### purehold (only 7+ until endgame) vs default
+A/B  N=300  A=cfg/purehold.json  B=default
+  A avg score: 67.3   B avg score: 68.8
+  A−B per match: -1.54 ± 2.65 (95% CI)
+  top-bot winner: A 49%  vs  B 51%
+  verdict: no significant difference
+### holdmore (unbalancedRack=16) vs default
+A/B  N=300  A=cfg/holdmore.json  B=default
+  A avg score: 67.3   B avg score: 68.8
+  A−B per match: -1.54 ± 2.65 (95% CI)
+  top-bot winner: A 49%  vs  B 51%
+  verdict: no significant difference
+### flush9 (dump later) vs default
+A/B  N=300  A=cfg/flush9.json  B=default
+  A avg score: 71.1   B avg score: 68.4
+  A−B per match: 2.69 ± 2.67 (95% CI)
+  top-bot winner: A 53%  vs  B 47%
+  verdict: A better (significant)
+### flush20 (dump earlier) vs default
+A/B  N=300  A=cfg/flush20.json  B=default
+  A avg score: 64.9   B avg score: 68.0
+  A−B per match: -3.14 ± 2.60 (95% CI)
+  top-bot winner: A 46%  vs  B 54%
+  verdict: B better (significant)
