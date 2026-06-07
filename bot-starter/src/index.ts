@@ -353,7 +353,21 @@ function onConnect(conn: DbConnection, identity: Identity, token: string) {
         }, 1500);
       }
     })
-    .subscribeToAllTables();
+    // Selective subscription: only the tables the bot needs — all of which are
+    // schema-stable. Avoids subscribeToAllTables pulling tables that changed
+    // server-side (bot_stats/tournament*/new tables), whose stale client
+    // bindings would desync BSATN parsing ("Can't deserialize an option type").
+    .subscribe([
+      "SELECT * FROM bot",
+      "SELECT * FROM bot_credential",
+      "SELECT * FROM match_state",
+      "SELECT * FROM match_participant",
+      "SELECT * FROM auction",
+      "SELECT * FROM auction_result",
+      "SELECT * FROM lobby",
+      "SELECT * FROM lobby_member",
+      "SELECT * FROM my_rack",
+    ]);
 
   conn.db.auction.onInsert((_ctx: EventContext, a) => handleAuction(conn, a as any));
   conn.db.auction.onUpdate((_ctx, _old, a) => handleAuction(conn, a as any));
